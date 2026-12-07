@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="QuanLyHomeStay.DTO/QuanLyHomeStay.DTO.csproj" />
+  <Project Path="QuanLyHomeStay.DAL/QuanLyHomeStay.DAL.csproj" />
+  <Project Path="QuanLyHomeStay.BLL/QuanLyHomeStay.BLL.csproj" />
+  <Project Path="QuanLyHomeStay/QuanLyHomeStay.csproj" />
+</Solution>
